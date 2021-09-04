@@ -37,3 +37,16 @@ Final Output:
 
 <img src="https://github.com/sathu95/ICP2/blob/main/Documentation/8.png" width="700" height="400">
 
+### Cube-shaped color grid
+
+Used block elements and in-line element properties to place boxes next to each other and on different rows. Styling of blocks to assign different colors.
+
+<img src="https://github.com/sathu95/ICP2/blob/main/Documentation/9.png" width="700" height="400">
+<img src="https://github.com/sathu95/ICP2/blob/main/Documentation/10.png" width="700" height="400">
+
+Final Output:
+
+<img src="https://github.com/sathu95/ICP2/blob/main/Documentation/11.png" width="700" height="400">
+
+
+
