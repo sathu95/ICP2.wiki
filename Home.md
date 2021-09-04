@@ -24,7 +24,9 @@ Following are the steps:
 
 Final Output:
 
-
+<img src="https://github.com/sathu95/ICP2/blob/main/Documentation/12.png" width="700" height="400">
+<img src="https://github.com/sathu95/ICP2/blob/main/Documentation/13.png" width="700" height="400">
+<img src="https://github.com/sathu95/ICP2/blob/main/Documentation/14.png" width="700" height="400">
 
 ## CSS Task
 
