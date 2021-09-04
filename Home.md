@@ -22,6 +22,10 @@ Following are the steps:
 <img src="https://github.com/sathu95/ICP2/blob/main/Documentation/3.png" width="700" height="400">
 <img src="https://github.com/sathu95/ICP2/blob/main/Documentation/4.png" width="700" height="400">
 
+Final Output:
+
+
+
 ## CSS Task
 
 ### Icon & recent tabs on Google page
