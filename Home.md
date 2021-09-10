@@ -2,6 +2,8 @@
 
 ## HTML Task
 
+### [Video link](https://youtu.be/IiNzKsrLXHI)
+
 ### CSS
 
 Defining styling & positioning attributes for headings, paragraphs, lists, images and videos.
